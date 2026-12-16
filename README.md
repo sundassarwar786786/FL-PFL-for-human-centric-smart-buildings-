@@ -80,20 +80,6 @@ The review follows the PRISMA guidelines.
   OR "heterogeneity"))
 ```
 
-### Study selection
-
-| Stage | Records |
-|---|---|
-| Identified (Scopus 398, Web of Science 100, IEEE Xplore 179, ScienceDirect 98) | 775 |
-| Removed: non-English (3) and duplicates (293) | −296 |
-| Title screening | 479 |
-| Excluded based on title | −269 |
-| Abstract screening | 210 |
-| Excluded based on abstract | −132 |
-| Full-text assessment | 78 |
-| Excluded based on full text | −26 |
-| **Studies included in the review** | **52** |
-
 ### PRISMA flow diagram
 
 <p align="center">
@@ -119,30 +105,6 @@ The 52 included studies are organized into three application-oriented domains an
 | Included studies | 3 | 5 | 4 | 9 | 14 | 17 |
 
 \* Up to the final search cut-off (November 25, 2026). 76.9% of the included studies were published from 2024 onward.
-
-## Publicly available implementations
-
-Open-source code associated with the reviewed studies:
-
-| Project | Year | Domain | Repository |
-|---|---|---|---|
-| Federated Building Energy Prediction (J. Li et al., 2022) | 2022 | EI | [Kirito-E2D/Federated-learning-based-prediction](https://github.com/Kirito-E2D/Federated-learning-based-prediction) |
-| Per-Hie-Het-FL (Rizwan et al., 2025) | 2025 | TC | [atifrizwan91/Per-Hie-Het-FL](https://github.com/atifrizwan91/Per-Hie-Het-FL) |
-| PersFL-LoadForecast (Dissem & Amayri, 2025) | 2025 | EI | [MaherDissem/PersFL-LoadForecast](https://github.com/MaherDissem/PersFL-LoadForecast) |
-| Federated Thermal Dynamics Modelling (Cui et al., 2025) | 2025 | TC | [hkuedl/Federated-Thermal-Dynamics-Modeling](https://github.com/hkuedl/Federated-Thermal-Dynamics-Modeling) |
-| Blockchain-Secured CFL/DFL (Kagawa et al., 2025) | 2025 | EI | [5G-Framework/FL_Edge](https://github.com/5G-Framework/FL_Edge) |
-| FTL Smart Building Energy Prediction (Ristovska et al., 2026) | 2026 | EII | [tamararistovska/FTL_Smart_Building_Energy_Prediction](https://github.com/tamararistovska/FTL_Smart_Building_Energy_Prediction) |
-| SWIFT-KD (Al Achy et al., 2026) | 2026 | EI | [Git-Jess-Hub/swift-kd](https://github.com/Git-Jess-Hub/swift-kd) |
-
-EI = Energy Intelligence; TC = Thermal Comfort & IEQ; EII = Edge Intelligence & IoT Infrastructure.
-
-## Future research directions
-
-The review proposes a prioritized research roadmap:
-
-1. **Standardized evaluation and reliable evidence**
-2. **Adaptive, resource-efficient, and trustworthy personalization**
-3. **Digital-twin-assisted human-centric intelligence**
 
 ## How to use this repository
 
