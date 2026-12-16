@@ -2,8 +2,6 @@
 
 `#PersonalizedFederatedLearning` `#FederatedLearning` `#SmartBuildings` `#HumanCentricAI` `#OccupantCentric` `#PrivacyPreservingLearning` `#EdgeIntelligence` `#SystematicReview` `#PRISMA`
 
-> **Review article, *Expert Systems***
-
 ## Authors
 
 **Sundas Sarwar**<sup>1</sup>,
